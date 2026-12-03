@@ -1,0 +1,10 @@
+/main/
+/v[0-9]*/
+
+# envs
+.env
+.envrc
+
+# Claude Code worktrees
+.claude/settings.local.json
+.claude/worktrees/
